@@ -1,110 +1,142 @@
-# 👋 Hey There! I'm Anurag Singh Baghel
+<!-- ==================== ANIMATED BANNER ==================== -->
+<a href="https://codegrills.in">
+    <img src="https://i.pinimg.com/originals/f6/9a/98/f69a983fb6ae0f701c053d55d71f5a84.gif" width="1200" height="300" alt="Animated Coding Banner">
+</a>
 
-### 🚀 Data Engineer | Python | SQL | Cloud Technologies
+<!-- ==================== INTRO ==================== -->
+<h3 align="center">
+  <samp>
+    &gt; Hey There!, I am
+    <b><a target="_blank" href="https://github.com/Anurag720">Anurag Singh Baghel</a></b>
+  </samp>
+</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anurag-singh-358a23216">LinkedIn</a> •
-  <a href="mailto:anuragbaghel746@gmail.com">Email</a> •
-  <a href="https://github.com/Anurag720">GitHub</a>
+  <samp>
+    「 Data Engineer | Python | SQL | Cloud Technologies 」
+    <br>
+    <a href="https://www.linkedin.com/in/anurag-singh-358a23216">「 Connect With Me 」</a>
+  </samp>
 </p>
 
----
+<!-- ==================== CODING GIF ==================== -->
+<p align="center">
+  <img align="right" alt="Coding" width="400"
+  src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif">
+</p>
 
-## 👨‍💻 About Me
+<!-- ==================== ABOUT ME ==================== -->
+# About Me
 
-I'm a Data Engineer passionate about building data solutions, exploring cloud technologies, and working with different programming languages and platforms.
+<p>
+  <img align="right" width="300" src="/assets/programmer.gif" alt="Coding gif" />
 
-- 🔹 Interested in Data Engineering, ETL/ELT, and Data Pipelines.
-- 🔹 Working with Python, SQL, and database technologies.
-- 🔹 Exploring Big Data and Cloud Computing.
-- 🔹 Enjoy solving problems and learning new technologies.
-- 🔹 Always curious about building scalable and efficient solutions.
+  ✌️ &emsp; Passionate about Data Engineering and Cloud Technologies<br/><br/>
+  ❤️ &emsp; Love building data pipelines and exploring new technologies<br/><br/>
+  ⚡ &emsp; Interested in ETL/ELT, Big Data and Data Warehousing<br/><br/>
+  📧 &emsp; Reach me anytime: anuragbaghel746@gmail.com<br/><br/>
+  💬 &emsp; Always open to learning and collaboration
+</p>
 
-📧 **Reach me:** anuragbaghel746@gmail.com
+<br>
 
----
+<!-- ==================== TECH STACK ==================== -->
+# 💻 Languages
 
-## 🛠️ Tech Stack & Technologies
+![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
+![SQL](https://img.shields.io/badge/SQL-blue?style=flat-square&logo=sql-server)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus)
+![C](https://img.shields.io/badge/C-black?style=flat-square&logo=c)
+![C#](https://img.shields.io/badge/C%23-232F3E?style=flat-square&logo=c-sharp)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
 
-### 💻 Programming Languages
+<br>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+# 📊 Data Engineering & Data Processing
 
-### 📊 Data Engineering & Analytics
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Core Concepts**
-
+**Core Concepts:**
 - ETL / ELT Pipelines
-- Data Transformation & Processing
-- Data Cleaning
-- SQL & Database Management
-- Data Warehousing
-- Data Modeling
+- Data Extraction and Transformation
+- Data Cleaning and Processing
+- SQL Queries and Database Management
+- Data Warehousing and Data Modeling
+- Batch and Streaming Data Processing
 
-### ⚡ Big Data & Pipeline Technologies
+<br>
 
-Tools to explore and include as you gain experience:
+# ⚡ Big Data & Pipeline Ecosystem
 
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
+<!-- Add technologies here as you gain hands-on experience -->
 
-### ☁️ Cloud Platforms
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-FDEE21?style=flat-square&logo=apachespark&logoColor=black)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
 
-![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+<br>
 
-### 🐳 DevOps & Development Tools
+# 🗄️ Databases & Data Warehousing
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Shell Scripting](https://img.shields.io/badge/Shell%20Scripting-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![Amazon Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=flat-square&logo=amazonredshift&logoColor=white)
 
-### 🔧 Other Technologies
+<br>
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Jetson Nano](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![dlib](https://img.shields.io/badge/dlib-00599C?style=for-the-badge)
+# ☁️ DevOps & Cloud Tools
 
----
+![Linux](https://img.shields.io/badge/Linux-563D7C?style=flat-square&logo=linux)
+![Shell Scripting](https://img.shields.io/badge/Shell%20Scripting-black?style=flat-square&logo=gnubash)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-darkblue?style=flat-square&logo=kubernetes)
+![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat-square&logo=amazon-aws)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-232F7E?style=flat-square&logo=microsoft-azure)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-black?style=flat-square&logo=google-cloud)
+![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
+![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
 
-## 📈 GitHub Statistics
+<br>
+
+# 🔧 Other Technologies
+
+![.NET](https://img.shields.io/badge/.NET-blue?style=flat-square&logo=.net)
+![Arduino](https://img.shields.io/badge/Arduino-orange?style=flat-square&logo=arduino)
+![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-silver?style=flat-square&logo=nvidia)
+![dlib](https://img.shields.io/badge/dlib-darkblue?style=flat-square)
+
+<br>
+
+<!-- ==================== GITHUB STATS ==================== -->
+# 📈 GitHub Stats
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Anurag720&show_icons=true&hide_border=true&theme=radical" />
   <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Anurag720&hide_border=true&theme=radical" />
 </p>
 
-### 🔝 Most Used Languages
+<!-- ==================== MOST USED LANGUAGES ==================== -->
+# 🔝 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anurag720&layout=compact&hide_border=true&theme=radical" />
+  <img alt="languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anurag720&layout=compact&hide_border=true&theme=radical" />
 </p>
 
-### 📊 Contribution Activity
+<!-- ==================== CONTRIBUTION GRAPH ==================== -->
+# 📊 Contribution Activity
 
-[![Anurag's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anurag720&theme=rogue)](https://github.com/Anurag720)
+[![Anurag's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anurag720&theme=rogue)](https://github.com/Anurag720/github-readme-activity-graph)
 
----
+<br>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! Let's connect and build something awesome together.
+  <samp>⭐ Thanks for visiting my profile! Keep Learning & Keep Building! ⭐</samp>
 </p>
