@@ -1,101 +1,87 @@
-<a href="https://codegrills.in">
-    <img src="https://i.pinimg.com/originals/f6/9a/98/f69a983fb6ae0f701c053d55d71f5a84.gif" width="1200" height="300">
-</a>
+# 👋 Hey, I'm Anurag Singh Baghel
 
+### 🚀 Data Engineer | Python | SQL | Big Data | Cloud Technologies
 
-<!-- Intro  -->
-<h3 align="center">
-  <samp>
-    &gt; Hey There!, I am
-    <b><a target="_blank" href="https://alsiam.com">Anurag Singh Baghel</a></b>
-  </samp>
-</h3>
+I enjoy building scalable data pipelines, working with large datasets, and transforming raw data into meaningful insights. Passionate about data engineering, cloud technologies, and designing reliable data infrastructure.
 
-<p align="center"> 
-  <samp>
-      「 I'm on an exciting journey into the world of cloud technologies 」
-      <br>
-    <a href="https://www.linkedin.com/in/anurag-singh-358a23216">「 Connect With Me 」</a>
-   
-  
-  </samp>
-</p>
+📫 **Email:** anuragbaghel746@gmail.com  
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/anurag-singh-358a23216)  
+🐙 **GitHub:** [Anurag720](https://github.com/Anurag720)
 
-<p align="center">  
-  <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif">
-</p>
+---
 
-<!-- About Section -->
-# About me
+## 👨‍💻 About Me
 
-<p>
-  <img align="right" width="300" src="/assets/programmer.gif" alt="Coding gif" />
+- 🔹 Interested in designing and building scalable ETL/ELT pipelines.
+- 🔹 Working with Python, SQL, and data processing technologies.
+- 🔹 Exploring Big Data, Cloud Computing, and Distributed Systems.
+- 🔹 Interested in Data Warehousing, Data Modeling, and Workflow Orchestration.
+- 🔹 Always learning and exploring modern data engineering tools.
 
-<br>
-    ✌️ &emsp; Enjoy exploring new technologies and platforms <br/><br/>
-  ❤️ &emsp; Love to write code and learning new features<br/><br/>
-  📧 &emsp; Reach me anytime: anuragbaghel746@gmail.com<br/><br/>
-  💬 &emsp; Ask me anything
-</p>
+---
 
-<br>
+## 🛠️ Tech Stack & Tools
 
-### Language:
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=darkblue)
-![C Badge](https://img.shields.io/badge/C-black?style=flat-square&logo=c)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![C# Badge](https://img.shields.io/badge/C%23-232F3E?style=flat-square&logo=c-sharp)
-![SQL Badge](https://img.shields.io/badge/SQL-blue?style=flat-square&logo=sql-server)
+### 💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
 
-<br>
+### ⚙️ Data Engineering & Big Data
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
 
-### Libraries & Frameworks:
-![.NET Badge](https://img.shields.io/badge/.NET-blue?style=flat-square&logo=.net)
-![Linux Badge](https://img.shields.io/badge/Linux-563D7C?style=flat-square&logo=linux)
-![Arduino Badge](https://img.shields.io/badge/Arduino-orange?style=flat-square&logo=arduino)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql)
-![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-silver?style=flat-square&logo=nvidia)
-![dlib Badge](https://img.shields.io/badge/dlib-darkblue?style=flat-square)
-![NumPy](https://img.shields.io/badge/Numpy%20-%23013243.svg?logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas%20-%23150458.svg?logo=pandas&logoColor=white)
+### 🔄 Data Pipeline & Orchestration
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Prefect](https://img.shields.io/badge/Prefect-070E10?style=for-the-badge&logo=prefect&logoColor=white)
 
-<br>
+### ☁️ Cloud Platforms
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-### DevOps & Cloud Tools:
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-%23327FC7.svg?logo=github&logoColor=white)
-![Shell Scripting](https://img.shields.io/badge/Shell%20Scripting-black?style=flat-square&logo=shell)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-darkblue?style=flat-square&logo=kubernetes)
-![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat-square&logo=amazon-aws)
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-232F7E?style=flat-square&logo=microsoft-azure)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-black?style=flat-square&logo=google-cloud)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel%20-%23000000.svg?logo=vercel&logoColor=white)
+### 🗄️ Databases & Data Warehousing
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Amazon Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=for-the-badge&logo=amazonredshift&logoColor=white)
 
-<br>
+### 📦 Data Processing & Formats
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![Apache Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apache&logoColor=white)
 
+### 🐳 DevOps & Development Tools
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+---
 
-
-### 📈 Stats
+## 📊 GitHub Statistics
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Anurag720&show_icons=true&hide_border=true&theme=radical" />
   <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Anurag720&hide_border=true&theme=radical" />
 </p>
 
-### 🔝 Most used languages
+### 🔝 Most Used Languages
+
 <p align="center">
-  <img alt="languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anurag720&layout=compact&hide_border=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anurag720&layout=compact&hide_border=true&theme=radical" />
 </p>
 
-[![Shubham's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Anurag720&theme=rogue)](https://github.com/Anurag720/github-readme-activity-graph)
+### 📈 Contribution Activity
 
+[![Anurag's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anurag720&theme=rogue)](https://github.com/Anurag720)
 
+---
 
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+⭐ *Building data pipelines, one dataset at a time!*
